@@ -169,7 +169,17 @@ public class StarsController {
     }
 
     // ===== STAR BALANCE =====
+// ===== DJEROGRAM STAR BALANCE =====
+public long djeroStars = 800000;
 
+public long getDjeroStars() {
+    return djeroStars;
+}
+
+public void setDjeroStars(long amount) {
+    if (amount < 0) amount = 0;
+    djeroStars = amount;
+}
     private long lastBalanceLoaded;
     private boolean balanceLoading, balanceLoaded;
     @NonNull
